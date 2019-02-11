@@ -1,1 +1,4 @@
 Welcome to the DEDS wiki!
+
+
+- data-driven product를 개발하는 데 필수적으로 사용되는 AWS를 넓고 얕게 이해해보자
